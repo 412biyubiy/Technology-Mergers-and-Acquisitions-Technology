@@ -497,6 +497,76 @@ Di setiap studi kasus, kita akan menjawab pertanyaan seperti:
 
 ---
 
+# Pembagian Sesi
+### 📚 LEVEL 1 — Business Foundation (3 sesi)
+
+* **Sesi 1:** Business Fundamentals + Strategy + Organization
+* **Sesi 2:** Accounting
+* **Sesi 3:** Corporate Finance + Economics
+
+---
+
+### 📚 LEVEL 2 — Financial Analysis (2 sesi)
+
+* **Sesi 4:** Financial Statement Analysis + Ratio Analysis
+* **Sesi 5:** Forecasting + Three-Statement Financial Modeling
+
+---
+
+### 📚 LEVEL 3 — Valuation (2 sesi)
+
+* **Sesi 6:** DCF + Comparable Company Analysis + Precedent Transactions
+* **Sesi 7:** Special Valuation (SaaS, AI, Cybersecurity, Marketplace)
+
+---
+
+### 📚 LEVEL 4 — Investment Banking (1 sesi)
+
+* **Sesi 8:** End-to-End M&A Process
+
+---
+
+### 📚 LEVEL 5 — Private Equity + Venture Capital (2 sesi)
+
+* **Sesi 9:** Private Equity + LBO
+* **Sesi 10:** Venture Capital + Startup Investing
+
+---
+
+### 📚 LEVEL 6 — Technology Assessment (2 sesi)
+
+* **Sesi 11:** Software Architecture + Cloud + Engineering
+* **Sesi 12:** Data + AI + Cybersecurity + GRC
+
+---
+
+### 📚 LEVEL 7 — Due Diligence (3 sesi)
+
+* **Sesi 13:** Technology Due Diligence
+* **Sesi 14:** Commercial Due Diligence
+* **Sesi 15:** Operational Due Diligence
+
+---
+
+### 📚 LEVEL 8 — Technology M&A (2 sesi)
+
+* **Sesi 16:** Technology M&A
+* **Sesi 17:** Post-Merger Integration
+
+---
+
+### 📚 LEVEL 9 — Case Studies (bebas)
+
+* Microsoft + GitHub
+* IBM + Red Hat
+* Lenovo + ThinkPad
+* Palo Alto Networks Acquisition Strategy
+* Francisco Partners Buy-and-Build
+* dll.
+
+---
+
+
 ## Menurut gua, ini bukan lagi sekadar belajar finance.
 
 Ini adalah **belajar cara berpikir seorang Technology M&A Advisor**.
